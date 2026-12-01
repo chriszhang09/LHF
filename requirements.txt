@@ -1,0 +1,9 @@
+# Research environment used for the CPU workflow checks (Python 3.11).
+# Optional Chignolin radius-graph extensions are listed in its training guide.
+numpy==1.26.4
+torch==2.5.1
+torch-geometric==2.6.1
+rdkit==2025.9.1
+matplotlib==3.10.0
+msgpack==1.0.3
+wandb==0.22.1

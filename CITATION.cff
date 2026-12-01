@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying manuscript when using this research software."
+type: software
+title: "Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion"
+authors:
+  - family-names: Zhang
+    given-names: Chengyi
+  - family-names: Zhang
+    given-names: Xuanxi
+  - family-names: Wang
+    given-names: Weizhou
