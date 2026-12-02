@@ -1,6 +1,6 @@
 # Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion
 
-**Chengyi Zhang, Xuanxi Zhang, and Weizhou Wang** · Chengyi Zhang and Xuanxi Zhang contributed equally.
+**Chengyi Zhang, Xuanxi Zhang, and Weizhou Wang**
 
 [Read the paper on arXiv (2612.02346)](https://arxiv.org/abs/2612.02346)
 
