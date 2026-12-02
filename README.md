@@ -2,6 +2,8 @@
 
 **Chengyi Zhang, Xuanxi Zhang, and Weizhou Wang** · Chengyi Zhang and Xuanxi Zhang contributed equally.
 
+[Read the paper (PDF)](docs/paper/learned-handed-frames.pdf)
+
 This repository implements learned handed frames (LHF) for Chignolin conformer generation and molecular generation on QM9 and GEOM-Drugs. During training, an encoder learns a right-handed frame from each clean structure. Three ordered nodes represent that frame in the denoiser. During sampling, the denoiser uses a fixed identity frame and returns the physical atoms.
 
 ## Installation
