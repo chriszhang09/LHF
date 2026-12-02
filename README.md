@@ -2,7 +2,7 @@
 
 **Chengyi Zhang, Xuanxi Zhang, and Weizhou Wang** · Chengyi Zhang and Xuanxi Zhang contributed equally.
 
-[Read the paper (PDF)](docs/paper/learned-handed-frames.pdf)
+[Read the paper on arXiv (2612.02346)](https://arxiv.org/abs/2612.02346)
 
 This repository implements learned handed frames (LHF) for Chignolin conformer generation and molecular generation on QM9 and GEOM-Drugs. During training, an encoder learns a right-handed frame from each clean structure. Three ordered nodes represent that frame in the denoiser. During sampling, the denoiser uses a fixed identity frame and returns the physical atoms.
 
@@ -70,7 +70,12 @@ The molecular generators build on EDM and JODO. The Chignolin implementations in
 ```bibtex
 @misc{zhang_learned_handed_frames,
   title  = {Learned Handed Frames for Chirality-Aware Equivariant Molecular Diffusion},
-  author = {Zhang, Chengyi and Zhang, Xuanxi and Wang, Weizhou}
+  author = {Zhang, Chengyi and Zhang, Xuanxi and Wang, Weizhou},
+  year = {2026},
+  eprint = {2612.02346},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  url = {https://arxiv.org/abs/2612.02346}
 }
 ```
 
